@@ -78,3 +78,20 @@ python3 scripts/river_cli.py search -b "頭前溪" -f mermaid
 | `-f` | `--format` | `tree` | 輸出格式：`tree`, `csv`, `json`, `jsonl`, `geojson`, `kml`, `mermaid` |
 | `-o` | `--output` | `stdout` | 指定輸出檔案路徑 (不指定則輸出於終端機) |
 | `--direction` | `--direction` | `down` | 追溯方向：`up` 向上追出海口, `down` 向下散發支流 |
+
+---
+
+## 4. Scope TUI 互動式終端瞄準鏡 (`scope`)
+> 規格書：[Planning/spec_river_scope.md](../../Planning/spec_river_scope.md)
+
+```bash
+# 啟動 6 分頁互動式終端介面
+python scripts/river_cli.py scope
+
+# 輸出指定分頁的靜態快照（適合自動化驗證）
+python scripts/river_cli.py scope --tab 1 --snapshot
+```
+
+- **6 大分頁 (`1`~`6`)**：全景水脈清單、流域聚合排行（支援 `j`/`k`/`H`/`L`）、拓樸異常雷達、互動式水系樹狀瀏覽 (Tree Explorer：`Enter`/`l` 進入支流、`h`/`u` 退回主幹)、Plugin 外掛透視（`w` / `[` / `]` 快切）、3D 剖面與權威外鏈。
+- **即時探針選單 (`x` / `f`)**：可用 `j`/`k` 選擇並執行 `river_cli trace/links`、`tw-moea-db`、`tw-gov-db`，結果依來源寫入 `local_probe` 或 `gov_db`。
+- **外部資產協作**：`o` 開啟 `$EDITOR` 沉浸筆記、`p` 背景開啟 OSM 網頁查詢。
