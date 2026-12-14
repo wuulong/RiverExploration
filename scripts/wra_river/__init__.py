@@ -24,6 +24,7 @@ from .operations import (
     hydrate_external_data,
     build_physical_directory_tree
 )
+from .scope_tui import run_scope_tui
 
 __all__ = [
     "load_registry",
@@ -40,5 +41,6 @@ __all__ = [
     "generate_profile_ascii",
     "format_authority_links",
     "hydrate_external_data",
-    "build_physical_directory_tree"
+    "build_physical_directory_tree",
+    "run_scope_tui"
 ]

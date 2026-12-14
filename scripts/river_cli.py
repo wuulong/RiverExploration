@@ -42,7 +42,8 @@ from wra_river import (
     generate_profile_ascii,
     format_authority_links,
     hydrate_external_data,
-    build_physical_directory_tree
+    build_physical_directory_tree,
+    run_scope_tui
 )
 
 def log_msg(level: str, msg: str):
@@ -139,6 +140,12 @@ def main():
     add_common_flags(p_exp)
     p_exp.add_argument("--target-dir", default="data/river_tree", help="目標目錄樹根路徑")
 
+    # scope
+    p_scope = subparsers.add_parser("scope", help="啟動 WRA-Civ 水文終端瞄準鏡 (Scope TUI)")
+    add_common_flags(p_scope)
+    p_scope.add_argument("--tab", type=int, default=1, help="初始分頁 (1~6)")
+    p_scope.add_argument("--snapshot", action="store_true", help="輸出靜態渲染快照後退出")
+
     # CGS 标准命令: version, schema, manual
     p_ver = subparsers.add_parser("version", help="顯示 CLI 版本資訊")
     add_common_flags(p_ver)
@@ -148,6 +155,10 @@ def main():
     add_common_flags(p_man)
 
     args = parser.parse_args()
+
+    if args.command == "scope":
+        run_scope_tui(args.input, initial_tab=args.tab, snapshot=args.snapshot)
+        return
 
     # 1. 處理無須載入註冊表的快速指令
     if args.command == "version":
