@@ -1,5 +1,16 @@
 # 版本歷史
 
+## v2.5.2 (Interactive Scope TUI & Probe Palette) - 2026-12-17
+*   **核心升級**：`river_cli.py` 導入互動式 6 分頁終端瞄準鏡介面（Scope TUI），整合水系樹狀瀏覽器（Tree Explorer）與探針指令面板（Probe Palette）。
+*   **方法論與技術進展**：
+    *   **互動式 6-Tab Scope TUI**：支援鍵盤優先（Keyboard-First）多視窗秒切，可即時檢視水系拓樸樹、流域統計、節點屬性、地理邊界與外部整合狀態。
+    *   **Tree Explorer & Probe Palette**：支援在終端機內直接展開/收合全台 150 主流水系與 1,380 筆支流親緣樹，並快速觸發查詢與診斷探針。
+*   **專書與工具歸檔**：
+    *   `scripts/river_cli.py` (Scope TUI 整合版)
+    *   `scripts/wra_river/` (TUI 元件與樹狀瀏覽器模組)
+
+---
+
 ## v2.5.1 (Official-Civ Topology Alignment & Pipeline-Native CGS v2.4) - 2026-09-13
 *   **核心升級**：水利署官方公告 6 碼與民間延伸程式碼衝突治理（17 組重複水脈純化對齊）、變更履歷追溯機制落庫、CGS v2.4 深度管道 (Pipeline-Native) 水理運算實裝、WRA-Civ 專題手冊對外白皮書歸檔。
 *   **方法論與技術進展**：

@@ -4,15 +4,15 @@ book_id: "RiverExploration"
 title: "流域導航：台灣母親之河的深度探索與實踐指南"
 category: "methodology"
 author: "wuulong / Antigravity"
-version: "2.5.1"
+version: "2.5.2"
 ---
 
 # 《流域導航：台灣母親之河的深度探索與實踐指南》
 
 ## 版本資訊
-*   **版本**：v2.5.1 (Official-Civ Topology Alignment & Pipeline-Native CGS v2.4)
-*   **日期**：2026-09-13
-*   **狀態**：完成水利署官方 6 碼與民間程式碼衝突治理 (1,380 筆純化)、變更履歷追溯落庫、CGS v2.4 管道水理運算實裝、WRA-Civ 專題手冊歸檔。
+*   **版本**：v2.5.2 (Interactive Scope TUI & Probe Palette)
+*   **日期**：2026-12-17
+*   **狀態**：完成 `river_cli.py` 互動式 6-Tab Scope TUI、Tree Explorer 與探針指令面板整合；延續 v2.5.1 水利署官方 6 碼與民間程式碼對齊 (1,380 筆純化) 與 CGS v2.4 管道水理運算。
 
 ## 目錄
 

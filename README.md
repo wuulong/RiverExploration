@@ -4,8 +4,8 @@
 
 ![License](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)
 ![Topic](https://img.shields.io/badge/Topic-River%20Exploration-blue.svg)
-![Version](https://img.shields.io/badge/Version-v2.1--Relic--Modeling-orange.svg)
-![AI-Assisted](https://img.shields.io/badge/AI--Assisted-OO--History-green.svg)
+![Version](https://img.shields.io/badge/Version-v2.5.2--WRA--Civ--TUI-orange.svg)
+![AI-Assisted](https://img.shields.io/badge/AI--Assisted-WRA--Civ%20%2B%20OO--History-green.svg)
 
 ## 📖 專案簡介
 
@@ -21,12 +21,11 @@
 - **數位孿生導航**：連結 `taiwan-history-atlas` 智庫，實踐 Layer 0-4 的全方位空間對照整合。
 - **WalkGIS 數位神經系統**：整合 [WalkGIS](https://walkgis-544663807110.us-west1.run.app/) 工具，推動「公民參與、集體共創、疊代豐富」的自生長圖資。
 
-## 🚀 v2.1 重大更新：遺跡與生存演義
+## 🚀 最新版本亮點 (v2.5.2)
 
-本版本正式引入了 **「超越文獻的硬證據」** 教學，幫助探索者在缺乏文字記載的史前時空中進行邏輯復原：
-- **OO-History 模型化**：採用 Root-Spec-Entity 三層繼承架構，系統化處理全台 2,500+ 處遺址資料。
-- **生存第一原理 (L3)**：透過「能源平衡模型」與「遷徙演演演演演演演演演演演演演演演演演演演演演演演演演演算法」，重建先民與河流博弈的生活樣態。
-- **空間拓樸驗證 (L4)**：利用離河距離 (HRD) 與高程位能模型，量化驗證地景假說。
+- **WRA-Civ 全台水系拓樸大一統**：整合水利署官方 6 碼與民間延伸編碼，涵蓋全台 150 條獨立入海水系、1,380 筆 3D 水理拓樸節點 (`taiwan_river_topology_registry.jsonl`) 與 1,403 個實體親緣目錄 (`data/river_tree/`)。
+- **萬用水文 CLI 與互動式 Scope TUI**：提供 `scripts/river_cli.py`（CGS v2.4），支援 `slice --lca`、`stats`、`hydrate`、`lint` 管道運算，並內建 6 分頁互動式 Scope TUI 與 Tree Explorer。
+- **跨時空模型化與 OO-History (v2.1+)**：採用 Root-Spec-Entity 三層繼承架構，結合生存第一原理 (L3) 與離河距離/高程位能空間驗證 (L4)。
 
 ## 🗺️ 內容目錄 (TOC)
 
